@@ -58,6 +58,8 @@
 
 ## **UML Class Diagram**
 
+![RT Project Class Diagram](https://user-images.githubusercontent.com/38762366/57913640-9e36f800-78bf-11e9-9fd2-3b10d06c2bb9.jpg)
+
 ## **Youtube Presentation**
 
 ## **References**
