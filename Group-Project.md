@@ -10,7 +10,25 @@
 
 ![CountPlayer](https://user-images.githubusercontent.com/38762366/57842646-8ef07580-77ff-11e9-9783-8e0166ce0df1.JPG)
 
-**4. Display all players from KEDAH**
+**3. Display Statistics**
+
+![Statistics(1)](https://user-images.githubusercontent.com/38762366/57900429-5bf7c180-7893-11e9-805f-27744c8de39d.JPG)
+
+![Statistics(2)](https://user-images.githubusercontent.com/38762366/57900431-5bf7c180-7893-11e9-97ea-6ce65f2a63f5.JPG)
+
+![Statistics(3)](https://user-images.githubusercontent.com/38762366/57900432-5bf7c180-7893-11e9-949e-d405358d5f58.JPG)
+
+![Statistics(3 1)](https://user-images.githubusercontent.com/38762366/57900435-61550c00-7893-11e9-8824-c985dcca92ad.JPG)
+
+![Statistics(4)](https://user-images.githubusercontent.com/38762366/57900436-61550c00-7893-11e9-91a9-a7435bde8a1d.JPG)
+
+![Statistics(5)](https://user-images.githubusercontent.com/38762366/57900437-61eda280-7893-11e9-9e17-0cc09ceb0302.JPG)
+
+![Statistics(6)](https://user-images.githubusercontent.com/38762366/57900438-61eda280-7893-11e9-976c-3f3dc328142f.JPG)
+
+![Statistics(7)](https://user-images.githubusercontent.com/38762366/57900573-eb04d980-7893-11e9-8f3d-d31175b40365.JPG)
+
+**4. Display All Players From KEDAH**
 
 ![PlayersFromKedah](https://user-images.githubusercontent.com/38762366/57843267-85b3d880-7800-11e9-9541-aa02881d4996.JPG)
 
@@ -24,13 +42,13 @@
 
 **6. Count the winning points**
 
-![WiningPoints(1)](https://user-images.githubusercontent.com/38762366/57859664-fa4d3e00-7825-11e9-8ed2-ca2c33120580.JPG)
+![WiningPoints(1)](https://user-images.githubusercontent.com/38762366/57900440-631ecf80-7893-11e9-9e56-06e06f1599d0.JPG)
 
-![WiningPoints(2)](https://user-images.githubusercontent.com/38762366/57859534-b78b6600-7825-11e9-9d54-2ecdd180ef38.JPG)
+![WiningPoints(2)](https://user-images.githubusercontent.com/38762366/57900441-631ecf80-7893-11e9-9fe8-ada738d8237f.JPG)
 
-![WiningPoints(3)](https://user-images.githubusercontent.com/38762366/57859535-b823fc80-7825-11e9-9f13-b56ca9c6f0d5.JPG)
+![WiningPoints(3)](https://user-images.githubusercontent.com/38762366/57900442-63b76600-7893-11e9-9eed-e35080bf7c1f.JPG)
 
-![WiningPoints(4)](https://user-images.githubusercontent.com/38762366/57859610-dbe74280-7825-11e9-8b7a-ef9ce60f280a.JPG)
+![WiningPoints(4)](https://user-images.githubusercontent.com/38762366/57900443-63b76600-7893-11e9-956b-acc580366d2d.JPG)
 
 **7. Display a player result**
 
