@@ -58,7 +58,7 @@
 
 ## **UML Class Diagram**
 
-![RT Project Class Diagram](https://user-images.githubusercontent.com/38762366/57913640-9e36f800-78bf-11e9-9fd2-3b10d06c2bb9.jpg)
+![Rojak](https://user-images.githubusercontent.com/38762366/57967048-a01abd00-798c-11e9-88a6-4303e44f342a.jpg)
 
 ## **Youtube Presentation**
 
