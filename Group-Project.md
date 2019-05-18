@@ -4,7 +4,7 @@
 
 **1. Check URLs**
 
-![checkUrls](https://user-images.githubusercontent.com/38762366/57842727-afb8cb00-77ff-11e9-9e9b-f7eb40890557.JPG)
+![checkUrls](https://user-images.githubusercontent.com/38762366/57967473-ee7e8a80-7991-11e9-9870-aaee5032f819.JPG)
 
 **2. Count the number of players**
 
