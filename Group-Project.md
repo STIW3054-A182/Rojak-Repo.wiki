@@ -2,7 +2,7 @@
 1. Download the project from Rojak-Repo. [Download zipfile here](https://github.com/STIW3054-A182/Rojak-Repo)
 2. Extract zipfile in your laptop.
 3. Open or import the file to any Java IDE.
-4. click on CheckURL class (main class pf the project), run it.
+4. Click on CheckURL class (main class pf the project), run it.
 
 ## **Result/ Output**
 
