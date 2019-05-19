@@ -1,4 +1,8 @@
 ## **User manual**
+1. Download the project from Rojak-Repo. [Download zipfile here](https://github.com/STIW3054-A182/Rojak-Repo)
+2. Extract zipfile in your laptop.
+3. Open or import the file to any Java IDE.
+4. click on CheckURL class (main class pf the project), run it.
 
 ## **Result/ Output**
 
@@ -30,29 +34,27 @@
 
 **4. Display All Players From KEDAH**
 
-![PlayersFromKedah](https://user-images.githubusercontent.com/38762366/57843267-85b3d880-7800-11e9-9541-aa02881d4996.JPG)
+![PlayersFromKedah](https://user-images.githubusercontent.com/38762366/57977620-c6913480-7a2e-11e9-9a99-82be7c28c103.JPG)
 
 **5. Display all TOP 3 players from each category**
 
-![DisplayTop3(1)](https://user-images.githubusercontent.com/38762366/57842647-8f890c00-77ff-11e9-8352-23acca2559f9.JPG)
+![DisplayTop3(1)](https://user-images.githubusercontent.com/38762366/57977565-fab82580-7a2d-11e9-9c4b-9e16e6adf982.JPG)
 
-![DisplayTop3(2)](https://user-images.githubusercontent.com/38762366/57842651-9021a280-77ff-11e9-9c2b-a1eaeb07688f.JPG)
-
-![DisplayTop3(3)](https://user-images.githubusercontent.com/38762366/57842653-9021a280-77ff-11e9-86fe-eb4800988bf6.JPG)
+![DisplayTop3(2)](https://user-images.githubusercontent.com/38762366/57977566-fb50bc00-7a2d-11e9-90f3-00621f90f354.JPG)
 
 **6. Count the winning points**
 
-![WiningPoints(1)](https://user-images.githubusercontent.com/38762366/57900440-631ecf80-7893-11e9-9e56-06e06f1599d0.JPG)
+![WiningPoints(1)](https://user-images.githubusercontent.com/38762366/57977593-7023f600-7a2e-11e9-94c6-ffb3eebe24e5.JPG)
 
-![WiningPoints(2)](https://user-images.githubusercontent.com/38762366/57900441-631ecf80-7893-11e9-9fe8-ada738d8237f.JPG)
+![WiningPoints(2)](https://user-images.githubusercontent.com/38762366/57977594-7023f600-7a2e-11e9-9423-230e9bd15353.JPG)
 
-![WiningPoints(3)](https://user-images.githubusercontent.com/38762366/57900442-63b76600-7893-11e9-9eed-e35080bf7c1f.JPG)
+![WiningPoints(3)](https://user-images.githubusercontent.com/38762366/57977595-70bc8c80-7a2e-11e9-9d7f-5c167d5d46ef.JPG)
 
-![WiningPoints(4)](https://user-images.githubusercontent.com/38762366/57900443-63b76600-7893-11e9-956b-acc580366d2d.JPG)
+![WiningPoints(4)](https://user-images.githubusercontent.com/38762366/57977605-9b0e4a00-7a2e-11e9-9543-674520f9526e.JPG)
 
 **7. Display a player result**
 
-![DisplayPlayerResult](https://user-images.githubusercontent.com/38762366/57842917-0c1bea80-7800-11e9-92af-bd3a89852ebc.JPG)
+![DisplayPlayerResult](https://user-images.githubusercontent.com/38762366/57977624-db6dc800-7a2e-11e9-8228-741363acc6a1.JPG)
 
 ## **JavaDoc**
 
