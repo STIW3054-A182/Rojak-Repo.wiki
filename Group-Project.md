@@ -12,6 +12,7 @@
 
 **2. Count the number of players**
 
+![countPlayer](https://user-images.githubusercontent.com/37305852/57980128-77acc480-7a59-11e9-84db-09aaada76b00.png)
 ![CountPlayer](https://user-images.githubusercontent.com/38762366/57842646-8ef07580-77ff-11e9-9783-8e0166ce0df1.JPG)
 
 **3. Display Statistics**
