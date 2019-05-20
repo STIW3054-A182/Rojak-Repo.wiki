@@ -58,6 +58,8 @@
 
 ## **JavaDoc**
 
+[Click here](https://stiw3054-a182.github.io/Rojak-Repo/JavaDoc/index.html) to browse the Javadoc.
+
 ## **UML Class Diagram**
 
 ![Rojak](https://user-images.githubusercontent.com/38762366/57967048-a01abd00-798c-11e9-88a6-4303e44f342a.jpg)
